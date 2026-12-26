@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fastapi-ssrf-pin"
+version = "0.1.0"
+description = "IP-pinned httpcore AsyncNetworkBackend to stop DNS rebinding SSRF on outbound FastAPI / httpx webhooks."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.27.0",
+    "httpcore>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[tool.setuptools.packages.find]
+include = ["ssrf_pin*"]
