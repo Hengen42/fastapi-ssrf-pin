@@ -52,6 +52,8 @@ pytest -v
 - **Need the full production relay?** If you also need HMAC-SHA256 webhook signing, an idempotent SQLite retry & dead-letter worker, Google Sheets batch relay, n8n workflow JSON, and Docker Compose out of the box, see the [FastAPI SSRF-Hardened Signed Webhook & Google Sheets Relay Kit](https://whop.com/hengen/fastapi-ssrf-webhook-sheets-kit/).
 - **Custom backend / automation work:** [hengen.com.tr](https://hengen.com.tr)
 
+- **Free n8n + Python Automation Vault ($0 bundle with 3 n8n templates + both MIT guards):** [whop.com/hengen/free-automation-vault](https://whop.com/hengen/free-automation-vault/)
+
 ## License
 
 MIT
